@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\crudcleanarchitecturewithmediator.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\crudcleanarchitecturewithmediator.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\repository\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\repository\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\data\\blogdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.domain\\repository\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|solutionrelative:crudcleanarchitecturewithmediator.domain\\repository\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.domain\\entity\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|solutionrelative:crudcleanarchitecturewithmediator.domain\\entity\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\createblog\\createblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\createblog\\createblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|solutionrelative:crudcleanarchitecturewithmediator.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\updateblog\\updateblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\updateblog\\updateblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\updateblog\\updateblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\updateblog\\updateblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|solutionrelative:crudcleanarchitecturewithmediator.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\migrations\\blogdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\migrations\\blogdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\migrations\\20240218075405_firstinitiate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\migrations\\20240218075405_firstinitiate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.api\\crudcleanarchitecturewithmediator.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|solutionrelative:crudcleanarchitecturewithmediator.api\\crudcleanarchitecturewithmediator.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.infrastructure\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76DAEB51-9561-4E42-8766-928382DE1461}|CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj|solutionrelative:crudcleanarchitecturewithmediator.infrastructure\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.api\\controllers\\apicontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B07BE3B-35D2-4189-955D-6B46B1883868}|CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj|solutionrelative:crudcleanarchitecturewithmediator.api\\controllers\\apicontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\deleteblog\\deleteblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\deleteblog\\deleteblogcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\deleteblog\\deleteblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\deleteblog\\deleteblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\commands\\createblog\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\commands\\createblog\\createblogcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\blogvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\blogvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogbyid\\getblogbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogbyid\\getblogbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogbyid\\getblogbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogbyid\\getblogbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\configureservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\common\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\common\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\common\\mapping\\imapperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\common\\mapping\\imapperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\getblogqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\getblogqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\getblogquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\blogs\\queries\\getblogs\\getblogquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.application\\crudcleanarchitecturewithmediator.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A1E527F-2746-48C0-BADB-F624F8655C0A}|CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj|solutionrelative:crudcleanarchitecturewithmediator.application\\crudcleanarchitecturewithmediator.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|d:\\dotnet projects\\crud api\\crudcleanarchitecturewithmediator\\crudcleanarchitecturewithmediator.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F7EA25-0E16-450F-8F59-20FD43B90B76}|CrudCleanArchitectureWithMediator.Domain\\CrudCleanArchitectureWithMediator.Domain.csproj|solutionrelative:crudcleanarchitecturewithmediator.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.API\\Controllers\\BlogController.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.API\\Controllers\\BlogController.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAswDAAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T07:29:00.607Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Entity\\Blog.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Domain\\Entity\\Blog.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Entity\\Blog.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Domain\\Entity\\Blog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T18:47:52.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IblogRepository.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Repository\\IblogRepository.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Domain\\Repository\\IblogRepository.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Repository\\IblogRepository.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Domain\\Repository\\IblogRepository.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAmwAsAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T16:03:52.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlogRepository.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Repository\\BlogRepository.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\Repository\\BlogRepository.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Repository\\BlogRepository.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\Repository\\BlogRepository.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAjwA0AAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:41:35.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogDbContext.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Data\\BlogDbContext.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\Data\\BlogDbContext.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Data\\BlogDbContext.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\Data\\BlogDbContext.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAQwA8AAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:36:14.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrudCleanArchitectureWithMediator.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAkAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-29T18:33:43.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateBlogCommandHandler.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommandHandler.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommandHandler.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommandHandler.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommandHandler.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAArwA8AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T05:39:57.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApiControllerBase.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Controllers\\ApiControllerBase.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.API\\Controllers\\ApiControllerBase.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Controllers\\ApiControllerBase.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.API\\Controllers\\ApiControllerBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T07:30:20.467Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateBlogCommandHandler.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommandHandler.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommandHandler.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommandHandler.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommandHandler.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAIwCEAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:06:27.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateBlogCommand.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\UpdateBlog\\UpdateBlogCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA0AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:03:29.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CrudCleanArchitectureWithMediator.API.csproj",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.API\\CrudCleanArchitectureWithMediator.API.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-06-29T18:33:43.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Program.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.API\\Program.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.API\\Program.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.API\\Program.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAD4vx8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-13T16:50:24.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\BlogDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\BlogDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\BlogDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\BlogDbContextModelSnapshot.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-19T15:38:11.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20240218075405_firstInitiate.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\20240218075405_firstInitiate.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\20240218075405_firstInitiate.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\20240218075405_firstInitiate.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\Migrations\\20240218075405_firstInitiate.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAA0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T07:54:06.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Infrastructure\\ConfigureServices.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\ConfigureServices.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Infrastructure\\ConfigureServices.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAABYAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-13T16:37:46.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteBlogCommandHandler.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommandHandler.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommandHandler.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommandHandler.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommandHandler.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:19:20.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteBlogCommand.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\DeleteBlog\\DeleteBlogCommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T06:18:18.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateBlogCommand.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Commands\\CreateBlog\\CreateBlogCommand.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAEwA0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-18T05:34:29.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BlogVm.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\BlogVm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T16:22:38.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GetBlogByIdQueryHandler.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQueryHandler.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQueryHandler.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQueryHandler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-15T17:11:20.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetBlogByIdQuery.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQuery.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQuery.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQuery.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogById\\GetBlogByIdQuery.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-15T17:09:08.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IMapperForm.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\IMapperForm.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\IMapperForm.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\IMapperForm.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\IMapperForm.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAASwA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-15T15:28:56.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\MappingProfile.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Common\\Mapping\\MappingProfile.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAEwA4AAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-15T15:35:15.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConfigureServices.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\ConfigureServices.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\ConfigureServices.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\ConfigureServices.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\ConfigureServices.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-13T15:56:11.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GetBlogQueryHandler.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQueryHandler.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQueryHandler.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQueryHandler.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQueryHandler.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAQwCEAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-15T15:12:45.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GetBlogQuery.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQuery.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQuery.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQuery.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\Blogs\\Queries\\GetBlogs\\GetBlogQuery.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAABLAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-14T16:24:12.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CrudCleanArchitectureWithMediator.Application.csproj",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Application\\CrudCleanArchitectureWithMediator.Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-02-14T15:48:45.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "CrudCleanArchitectureWithMediator.Domain\\Class1.cs",
+              "ToolTip": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Domain\\Class1.cs",
+              "RelativeToolTip": "CrudCleanArchitectureWithMediator.Domain\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-02-13T15:39:02.119Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

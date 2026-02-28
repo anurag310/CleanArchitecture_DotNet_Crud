@@ -40,7 +40,6 @@ D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitect
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\staticwebassets.build.json
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\staticwebassets.development.json
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\scopedcss\bundle\CrudCleanArchitectureWithMediator.API.styles.css
-D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.API.csproj.CopyComplete
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.API.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\refint\CrudCleanArchitectureWithMediator.API.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.API.pdb
@@ -117,3 +116,5 @@ D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitect
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\bin\Debug\net7.0\Microsoft.EntityFrameworkCore.Design.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\bin\Debug\net7.0\Mono.TextTemplating.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\bin\Debug\net7.0\System.CodeDom.dll
+D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.API.sourcelink.json
+D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.API\obj\Debug\net7.0\CrudClea.15D669A0.Up2Date

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "021rDbMoyWJRi6xrNkICYIedz36rPla1A+/7KJv8gcCU/idH5t6SgE3oWE83gMCRsrezaTjZtbyK+Q3PmgNpyg==",
+  "dgSpecHash": "MhOSLf7E8cFYw3H3TRCFgWeAXSUbyeXF4Eb1N6lHc9kMVnYazcD+y//B/i3yB4hxd5J+M8GOdIlhPYGtmvnpPQ==",
   "success": true,
   "projectFilePath": "D:\\DotNet Projects\\CRUD API\\CrudCleanArchitectureWithMediator\\CrudCleanArchitectureWithMediator.Infrastructure\\CrudCleanArchitectureWithMediator.Infrastructure.csproj",
   "expectedPackageFiles": [

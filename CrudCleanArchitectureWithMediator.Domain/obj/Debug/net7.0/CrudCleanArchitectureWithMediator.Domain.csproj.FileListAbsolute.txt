@@ -10,3 +10,4 @@ D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitect
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Domain\obj\Debug\net7.0\refint\CrudCleanArchitectureWithMediator.Domain.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Domain\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Domain.pdb
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Domain\obj\Debug\net7.0\ref\CrudCleanArchitectureWithMediator.Domain.dll
+D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Domain\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Domain.sourcelink.json

@@ -8,8 +8,9 @@ D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitect
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.AssemblyInfoInputs.cache
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.AssemblyInfo.cs
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.csproj.CoreCompileInputs.cache
-D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.csproj.CopyComplete
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\refint\CrudCleanArchitectureWithMediator.Application.dll
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.pdb
 D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\ref\CrudCleanArchitectureWithMediator.Application.dll
+D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudCleanArchitectureWithMediator.Application.sourcelink.json
+D:\DotNet Projects\CRUD API\CrudCleanArchitectureWithMediator\CrudCleanArchitectureWithMediator.Application\obj\Debug\net7.0\CrudClea.AB26BC02.Up2Date

@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CrudCleanArchitectureWithMediator.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4a955616a39632c3d8fce2a996874fe39140947")]
 [assembly: System.Reflection.AssemblyProductAttribute("CrudCleanArchitectureWithMediator.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CrudCleanArchitectureWithMediator.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
